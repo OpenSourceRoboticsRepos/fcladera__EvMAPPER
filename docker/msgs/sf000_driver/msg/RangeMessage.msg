@@ -1,0 +1,10 @@
+std_msgs/Header header
+int32 first_return_raw
+int32 first_return_filtered
+int32 first_return_strength
+int32 last_return_raw
+int32 last_return_filtered
+int32 last_return_strength
+int32 background_noise
+int32 temperature
+int32 yaw_angle
